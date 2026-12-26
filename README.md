@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Muhammad Shafin Javaid
 
 **Civil Engineer | Hydraulic Analyst | Researcher in Computational Hydraulics & Water Engineering**
