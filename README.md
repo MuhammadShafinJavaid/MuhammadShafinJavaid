@@ -37,6 +37,6 @@ Research repositories and technical projects are being developed in:
 ### Connect
 - **LinkedIn:** www.linkedin.com/in/shafin-javaid-45a0221a2
 - **ORCID:** [link to be added]
-- **Email:** [muhammad.shafinjavaid@pia-global.com]
+- **Email:** muhammad.shafinjavaid@pia-global.com
 
 *Interested in research collaborations and engineering applications that advance water security, infrastructure resilience, and sustainable development.*
