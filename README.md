@@ -35,7 +35,7 @@ Research repositories and technical projects are being developed in:
 - **BSc Civil Engineering**, UET Lahore (2021–2025)
 
 ### Connect
-- **LinkedIn:** [www.linkedin.com/in/shafin-javaid-45a0221a2]
+- **LinkedIn:** www.linkedin.com/in/shafin-javaid-45a0221a2
 - **ORCID:** [link to be added]
 - **Email:** [muhammad.shafinjavaid@pia-global.com]
 
